@@ -68,4 +68,4 @@ summary: "
 
 ## Class Signing Sheet ✍🏻
 - [Class of 2024](../../files/fluids/MIE312-2024.jpg)
-- [Class of 2026](../../files/fluids/MIE312-2026.PNG)
+- [Class of 2026](../../files/fluids/MIE312-2026.png)
