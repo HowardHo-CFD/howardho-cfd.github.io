@@ -56,7 +56,7 @@ summary: "
 
 - [Bernoulli Equation Simulator - Airfoil ✈](interactive-tools/bernoulli-airfoil/)
 
-## Sampple Slides and Handout :book:
+## Sample Slides and Handout :book:
 - [Slides - Drag Force](../../files/fluids/Drag-slides.pdf)
 - [Handout - Drag Force](../../files/fluids/Drag-handout.pdf)
 - [Slides - Buoyancy and Pressure on Curved Surface](../../files/fluids/Buoyancy-and-Curved-Pressure-slides.pdf)

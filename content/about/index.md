@@ -26,9 +26,7 @@ layoutBackgroundBlur: true
 
 <div style="text-align: justify;">
 
-Dr. Howard Haonan Ho completed his undergraduate degree in Mechanical Engineering at the University of Nottingham and was awarded the Best Project award from the Institution of Mechanical Engineers (UK). After this, he obtained his M.A.Sc. and Ph.D. in the area of Computational Fluid Dynamcis from the University of Toronto. While doing his Ph.D., Dr. Ho completed a 2-year certification program in higher education teaching.
-
-At the University of Toronto, he led a research project investigating turbulence modeling of Synthetic Jet Actuator (SJA) arrays with open-loop control systems on a bluff bodies using high-performance computing. He has published multiple peer-reviewed papers in the ASME Journal of Fluids Engineering and Physics of Fluids and has presented multiple conference papers. As an instructor and teaching assistant, he has extensive experience teaching fluid mechanics, dynamics, and computational fluid dynamics.
+Dr. Howard Haonan Ho is a postdoctoral research fellow at the University of Toronto, specializing in turbulence modeling, flow control, high-performance computing, and reinforcement learning. He holds an M.A.Sc. and a Ph.D. from the University of Toronto, where his doctoral research used wall-resolved Large Eddy Simulation (LES) to model turbulence in synthetic jet actuator (SJA) arrays for open-loop flow control on bluff bodies. He earned his undergraduate degree in Mechanical Engineering at the University of Nottingham, where he received the Best Project Award from the Institution of Mechanical Engineers (IMechE, UK) for his research on oil churning within a model gearbox. His work appears in peer-reviewed journals including the ASME Journal of Fluids Engineering and Physics of Fluids, and he has presented at numerous conferences. Dr. Ho is also a dedicated educator. As an instructor and teaching assistant, he has taught fluid mechanics, dynamics, and HVAC systems extensively. During his doctoral studies, he completed a two-year certification program in higher education teaching as well as the Prospective Professor in Training program.
 
 </div>
 

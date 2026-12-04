@@ -59,6 +59,10 @@ summary: " "
 
 - [Tutorial 11 - Ch.7 - External Flow](/files/fluids/2026/Tutorial-11-Ch7-Drag-Force.pdf)
 
+## Spare Animations
+- [Boundary Layer](/img/teaching/boundary-layer-1.mp4)
+- [Boundary Layer with Transition](/img/teaching/boundary-layer-2.mp4)
+
 ## Past Midterms :zap: 
 - [2026-1](midterm-1)
 - [2026-2](midterm-2)
