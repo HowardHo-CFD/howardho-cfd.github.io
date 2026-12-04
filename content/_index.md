@@ -16,8 +16,10 @@
     "\"I have not failed. I've just found 10,000 ways that won't work.\" — Thomas Edison",
     "\"Any sufficiently advanced technology is indistinguishable from magic.\" — Arthur C. Clarke",
     "\"Never tell me the odds.\" — Han Solo",
+    "\"The greatest teacher, failure is.\" - Master Yoda,
     "\"If debugging is the process of removing bugs, then programming must be the process of putting them in.\" — Edsger W. Dijkstra",
     "Caffeinated, Frustrated, Discouraged (CFD)"
+    // "I'm aliveeeeeeeee"
   ];
 
   // CFD : D for doomed or discouraged (despaired - legacy)

@@ -67,4 +67,5 @@ summary: "
 - [2026](2026)
 
 ## Class Signing Sheet ✍🏻
-- [Class of 2024-2025](../../files/fluids/MIE312-2024.jpg)
+- [Class of 2024](../../files/fluids/MIE312-2024.jpg)
+- [Class of 2026](../../files/fluids/MIE312-2026.PNG)
